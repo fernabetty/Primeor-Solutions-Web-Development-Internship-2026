@@ -1,0 +1,76 @@
+/* Base styles: mobile */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Arial, sans-serif; line-height: 1.6; }
+
+header {
+    display: flex;
+    flex-wrap: wrap;          /* lets the menu drop to a new line */
+    justify-content: space-between;
+    align-items: center;
+    background: #222;
+    padding: 15px 20px;
+}
+header a { color: white; text-decoration: none; }
+.logo { font-size: 1.3rem; font-weight: bold; }
+
+/* Hide the checkbox but keep it usable by keyboard */
+#menu-toggle { position: absolute; opacity: 0; }
+.hamburger { color: white; font-size: 1.8rem; cursor: pointer; }
+#menu-toggle:focus-visible + .hamburger { outline: 2px solid white; }
+
+nav { display: none; width: 100%; }
+nav a { display: block; padding: 10px 0; }
+
+/* When ticked, show the menu */
+#menu-toggle:checked ~ nav { display: block; }
+
+main { padding: 20px; }
+.grid {
+    display: grid;
+    grid-template-columns: 1fr;   /* 1 column */
+    gap: 15px;
+    margin-top: 20px;
+}
+.box {
+    background: #dbe7f5;
+    padding: 40px 20px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.box:hover {
+    transform: translateY(-5px);
+}
+footer { background: #222; color: white; text-align: center; padding: 15px; }
+
+/* Tablet */
+@media (min-width: 600px) {
+    .grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* Desktop */
+@media (min-width: 992px) {
+    .hamburger, #menu-toggle { display: none; }
+    nav { display: flex; gap: 25px; width: auto; }
+    .grid { grid-template-columns: repeat(3, 1fr); }
+    main { max-width: 1100px; margin: 0 auto; }
+}
+
+nav a:focus-visible {
+    outline: 2px solid #ffffff;
+    outline-offset: 4px;
+    border-radius: 4px;
+}
+@media (max-width: 991px) {
+    nav a {
+        border-bottom: 1px solid #444;
+        padding: 12px 10px;
+    }
+
+    nav a:hover {
+        background-color: #333;
+        border-radius: 5px;
+    }
+}

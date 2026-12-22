@@ -1,0 +1,4 @@
+.git-backup/
+*.pdf
+.DS_Store
+Thumbs.db
