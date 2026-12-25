@@ -101,18 +101,20 @@ This repository serves as a record of my practical learning, project development
 
 ## Screenshots
 
+## Screenshots
+
 ### Level 1
-![Level 1 Task 1](screenshots/level1-task1-1.png)
-![Level 1 Task 1](screenshots/level1-task1-2.png)
-![Level 1 Task 2](screenshots/level1-task2-1.png)
+![Level 1 Task 1](level1-task1-1.png)
+![Level 1 Task 1](level1-task1-2.png)
+![Level 1 Task 2](level1-task2-1.png)
 
 ### Level 2
-![Level 2 Task 1](screenshots/level2-task1-1.png)
-![Level 2 Task 2](screenshots/level2-task2-1.png)
+![Level 2 Task 1](level2-task1-1.png)
+![Level 2 Task 2](level2-task2-1.png)
 
 ### Level 3
-![Level 3 Task 1](screenshots/level3-task1-1.png)
-![Level 3 Task 1](screenshots/level3-task1-2.png)
-![Level 3 Task 2](screenshots/level3-task2-1.png)
-![Level 3 Task 2](screenshots/level3-task2-2.png)
-![Level 3 Task 2](screenshots/level3-task2-3.png)
+![Level 3 Task 1](level3-task1-1.png)
+![Level 3 Task 1](level3-task1-2.png)
+![Level 3 Task 2](level3-task2-1.png)
+![Level 3 Task 2](level3-task2-2.png)
+![Level 3 Task 2](level3-task2-3.png)
